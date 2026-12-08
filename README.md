@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/36026255/about.md)
 <h1 align="center">Hey, I'm Divyanshu Roy 👋</h1>
 
 <p align="center">
@@ -70,11 +69,11 @@ Upload images and manage their captions, with separate frontend and backend comp
 **❤️ Heart Disease Prediction** · `Python` `Scikit-learn` `Streamlit`
 ML app comparing Logistic Regression, KNN, Naive Bayes, Decision Tree and SVM classifiers.
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyaroy0909-droid&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyaroy0909-droid&layout=compact&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/divyaroy0909-droid?tab=repositories"><img src="https://img.shields.io/github/followers/divyaroy0909-droid?label=Followers&style=for-the-badge&logo=github&color=181717"/></a>
+  <a href="https://github.com/divyaroy0909-droid?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-blue?style=for-the-badge&logo=github"/></a>
 </p>
 
 ---
