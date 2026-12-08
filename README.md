@@ -38,7 +38,7 @@ I'm a Computer Science and Engineering undergraduate at IIIT Vadodara who loves 
 |:---:|:---:|:---:|
 | 🟠 **LeetCode** | [Sprouty_Core](https://leetcode.com/u/Sprouty_Core/) | 600+ solved · Contest rating **1791** |
 | 🔵 **Codeforces** | [divyaroy0909](https://codeforces.com/profile/divyaroy0909) | **Pupil** · Peak rating 1233 |
-| 🟤 **CodeChef** | [able_sirena_47](https://www.codechef.com/users/able_sirena_47) | **2★** · Rating 1508 (provisional) |
+| 🟤 **CodeChef** | [able_sirena_47](https://www.codechef.com/users/able_sirena_47) | **2★** · Rating 1535 |
 
 </div>
 
