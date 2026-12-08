@@ -1,72 +1,125 @@
-<h1 align="center">Divyanshu Roy</h1>
-<p align="center"><b>Computer Science Undergraduate | Full-Stack Developer | Competitive Programmer | ML Enthusiast</b></p>
+<div align="center">
 
-I'm a Computer Science and Engineering undergraduate at IIIT Vadodara, passionate about building practical web applications, problem solving, and machine learning projects.
+# 👋 Hi, I'm Divyanshu Roy
 
-I enjoy working across the stack, from designing REST APIs and authentication flows to building React frontends and deploying applications. I also love data structures and algorithms, and I regularly compete on LeetCode, Codeforces and CodeChef.
+### Full-Stack Developer · Competitive Programmer · ML Enthusiast
 
+**CSE undergrad @ IIIT Vadodara** · Gujarat, India 🇮🇳
 
-🎓 B.Tech in Computer Science and Engineering at **IIIT Vadodara** (2025–2029)  
-💻 Building full-stack MERN applications and ML-powered apps  
-🧠 1,000+ DSA problems solved · LeetCode contest rating **1791**  
-🌱 Open-source contributor at **GirlScript Summer of Code 2026**  
-🏅 Qualified **JEE Advanced 2025**  
+<a href="https://linkedin.com/in/divyanshu-roy-7287a7381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:divyaroy0909@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://leetcode.com/u/Sprouty_Core/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a> <a href="https://codeforces.com/profile/divyaroy0909"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a> <a href="https://www.codechef.com/users/able_sirena_47"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+
+<br/>
+
+<a href="https://github.com/divyaroy0909-droid?tab=repositories"><img src="https://img.shields.io/github/followers/divyaroy0909-droid?label=Followers&style=for-the-badge&logo=github&color=181717"/></a>
+<img src="https://img.shields.io/badge/DSA-1000%2B_Solved-success?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LeetCode_Rating-1791-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm a Computer Science and Engineering undergraduate at IIIT Vadodara who loves building practical web apps and solving hard problems. I work across the stack, from REST APIs and authentication to React frontends and deployment, and I enjoy turning brute force ideas into clean, optimized solutions.
+
+- 🎓 B.Tech in Computer Science & Engineering at **IIIT Vadodara** (2025–2029)
+- 💻 Building full-stack **MERN** applications and ML-powered apps
+- 🧠 **1,000+** DSA problems solved across LeetCode, Codeforces and CodeChef
+- 🌱 Open-source contributor at **GirlScript Summer of Code 2026**
+- 🏅 Qualified **JEE Advanced 2025**
+
+---
 
 ## 🏆 Competitive Programming
 
-| Platform | Profile | Stats |
-|---|---|---|
-| LeetCode | [Sprouty_Core](https://leetcode.com/u/Sprouty_Core/) | 600+ problems · Contest rating **1791** |
-| Codeforces | [divyaroy0909](https://codeforces.com/profile/divyaroy0909) | **Pupil** · Peak rating 1233 |
-| CodeChef | [able_sirena_47](https://www.codechef.com/users/able_sirena_47) | **2★** · Rating 1508 (provisional) |
+<div align="center">
 
-**Topics:** arrays, hashing, two pointers, sliding window, binary search, stacks, trees, graphs, greedy, backtracking, dynamic programming
+| Platform | Profile | Achievement |
+|:---:|:---:|:---:|
+| 🟠 **LeetCode** | [Sprouty_Core](https://leetcode.com/u/Sprouty_Core/) | 600+ solved · Contest rating **1791** |
+| 🔵 **Codeforces** | [divyaroy0909](https://codeforces.com/profile/divyaroy0909) | **Pupil** · Peak rating 1233 |
+| 🟤 **CodeChef** | [able_sirena_47](https://www.codechef.com/users/able_sirena_47) | **2★** · Rating 1508 (provisional) |
 
-## 🚀 Featured Projects
+</div>
 
-| Project Name | Repository Link | Working Demo / Link |
-|---|---|---|
-| **Restaurant Management Platform**: menu, cart, checkout, order history, table booking, JWT auth and admin workflows (MERN) | [View Repository](https://github.com/divyaroy0909-droid?tab=repositories) | Deployed on Vercel + Render (add link) |
-| **Crop Disease Prediction**: classifies crop leaf images with prediction confidence and recommendations (TensorFlow, Streamlit) | [View Repository](https://github.com/divyaroy0909-droid?tab=repositories) | Coming soon |
-| **Image Caption Application**: upload images and manage their captions (MERN) | [View Repository](https://github.com/divyaroy0909-droid?tab=repositories) | Coming soon |
-| **Heart Disease Prediction**: compares Logistic Regression, KNN, Naive Bayes, Decision Tree and SVM (Python, Scikit-learn, Streamlit) | [View Repository](https://github.com/divyaroy0909-droid?tab=repositories) | Coming soon |
+**Topics I'm comfortable with:** arrays · hashing · two pointers · sliding window · binary search · stacks · trees · graphs · greedy · backtracking · dynamic programming
 
-## 🛠️ Technical Skills
+---
 
-**Programming Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## 📂 Featured Projects
 
-**Frontend Development**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+<div align="center">
 
-**Backend Development & Databases**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
+| Project | Tech | Links |
+|:---|:---|:---|
+| 🍽️ **Restaurant Management Platform**<br/>Menu browsing, cart, checkout, order history and table booking. JWT auth with httpOnly cookies, role-based customer/admin access and admin workflows. | `MongoDB` `Express` `React` `Node.js` | [📦 Repository](https://github.com/divyaroy0909-droid?tab=repositories) · [🌐 **Live Demo**](https://restaurant-mern-amber.vercel.app/) |
+| 🌾 **Crop Disease Prediction**<br/>Classifies crop leaf images and shows prediction confidence with recommendations. | `TensorFlow` `Streamlit` | [📦 Repository](https://github.com/divyaroy0909-droid?tab=repositories) |
+| 🖼️ **Image Caption Application**<br/>Upload images and manage their captions with separate frontend and backend. | `MongoDB` `Express` `React` `Node.js` | [📦 Repository](https://github.com/divyaroy0909-droid?tab=repositories) |
+| ❤️ **Heart Disease Prediction**<br/>Compares Logistic Regression, KNN, Naive Bayes, Decision Tree and SVM classifiers. | `Python` `Scikit-learn` `Streamlit` | [📦 Repository](https://github.com/divyaroy0909-droid?tab=repositories) |
 
-**AI, Machine Learning & Data**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+</div>
 
-**Developer Tools & Deployment**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+---
 
-**Additional experience:** REST APIs, JWT authentication with httpOnly cookies, role-based access control, Mongoose schema modeling, Postman API testing, and frontend/backend deployment.
+## 🛠️ Tech Stack
 
-## 📈 GitHub Statistics
+<p align="center"><b>Languages</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=divyaroy0909-droid&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+<p align="center"><b>Web Development</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+</p>
 
-![Most used programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyaroy0909-droid&layout=compact&hide_border=true&theme=github_dark)
+<p align="center"><b>Databases & Tools</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
-## 🌱 Current Focus
+<p align="center"><b>Machine Learning</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
 
-- Building robust full-stack applications and deploying them to production
-- Exploring machine learning through hands-on prediction apps
-- Strengthening data structures, algorithms, and competitive programming
-- Learning through open-source contributions and iterative development
+---
 
-## 🤝 Connect With Me
+## 🌱 Currently Focused On
 
-💻 GitHub: [divyaroy0909-droid](https://github.com/divyaroy0909-droid)  
-🌐 LinkedIn: [Divyanshu Roy](https://linkedin.com/in/divyanshu-roy-7287a7381)  
-📧 Email: [divyaroy0909@gmail.com](mailto:divyaroy0909@gmail.com)  
+- 🏗️ Building robust full-stack apps and deploying them to production
+- 🤖 Exploring machine learning through hands-on prediction apps
+- 🧩 Sharpening data structures, algorithms and contest performance
+- 🌍 Learning through open-source contributions
 
-*Solve it, optimize it, ship it.* 🚀
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/divyanshu-roy-7287a7381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:divyaroy0909@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://leetcode.com/u/Sprouty_Core/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a> <a href="https://codeforces.com/profile/divyaroy0909"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a> <a href="https://www.codechef.com/users/able_sirena_47"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
+
+<br/><br/>
+
+*"Solve it, optimize it, ship it."* 🚀
+
+</div>
